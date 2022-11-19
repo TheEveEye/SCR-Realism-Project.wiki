@@ -69,6 +69,8 @@ Creates a new driver and adds it the the list of drivers of the active shift, th
 
 ### add leg
 
+**Alternative Syntaxes:** None
+
 **Arguments:** `<Driver ID> <Route Number> <Starting Frame> <Starting Station> <Ending Station>`<br>
 `Driver ID`: The ID of the assigned driver.<br>
 `Route Number`: The route number or the formatted route number (R0xx)<br>
