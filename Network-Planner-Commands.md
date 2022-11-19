@@ -82,6 +82,6 @@ Creates a leg to that assigned driver and adds it to the list of legs of the act
 
 #### Examples
 
-`add leg 0 1 0 sc sac` will create a new leg on R001 under Driver ID 0, then will spawn on frame 0, which is 00:00:00. The driver will start the leg at Stepford Central, then ends at Stepford Airport Central.
+`add leg 0 1 0 sc sac` will create a new leg on R001 under Driver ID 0, then will spawn on frame 0, which is +00:00:00, relative to the start time of the shift. The driver will start the leg at Stepford Central, then ends at Stepford Airport Central.
 
-`add leg 1 24 4560 sc lbts` will create a new leg on R024 under Driver ID 1, then will spawn on frame 2560, which is 19:00:00. The driver will start the leg at Stepford Central, then ends at Llyn-by-the-Sea.
+`add leg 1 24 120 sc lbts` will create a new leg on R024 under Driver ID 1, then will spawn on frame 2560, which is +00:30:00 minutes after the shift has started. The driver will start the leg at Stepford Central, then ends at Llyn-by-the-Sea.
