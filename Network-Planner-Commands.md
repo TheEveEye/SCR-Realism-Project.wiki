@@ -6,7 +6,7 @@ This page documents all commands that can be executed in the Network Planner, in
 - `[argument]` - Optional argument
 
 # Static Commands
-Static commands are commands, that can be executed without needing information of a selected shift.<br>
+Static commands are commands, that can be executed without needing information of a selected shift.<br>bruh </br>
 
 
 ### helloworld
