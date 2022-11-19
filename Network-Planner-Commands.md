@@ -22,7 +22,7 @@ Returns "Hello World!" in the console.
 
 No arguments
 
-**Alternative Syntaxes:** None
+**Alternative Syntaxes:** `exit`
 
 Closes the program.  
 
