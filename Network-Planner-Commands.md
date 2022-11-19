@@ -53,10 +53,10 @@ Adds a new instance of an object to the currently selected shift.
 
 **Alternative Syntaxes:** None
 
-**Arguments:** `<Route Number> <Spawning Frame> <Driver Name>`
-Route Number: The route number or the formatted route number (R0xx)
-Spawning Frame: The time the driver will spawn at a depot in Frames (ADD LINK LATER)
-Driver Name: The name of the driver. This is changable later, so don't worry about entering the name of the real driver.
+**Arguments:** `<Route Number> <Spawning Frame> <Driver Name>`<br>
+`Route Number`: The route number or the formatted route number (R0xx)<br>
+`Spawning Frame`: The time the driver will spawn at a depot in Frames (ADD LINK LATER)<br>
+`Driver Name`: The name of the driver. This is changable later, so don't worry about entering the name of the real driver.
 
 Creates a new driver and adds it the the list of drivers of the active shift, then exports it. This driver instance can then be used to add legs, get the timetable of the driver, and many other things.
 
