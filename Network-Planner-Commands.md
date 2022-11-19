@@ -69,4 +69,17 @@ Creates a new driver and adds it the the list of drivers of the active shift, th
 
 ### add leg
 
-**Arguments:** `<Driver ID> <Route Number> <Starting Frame> <Starting Station> <Ending Station>` (NOT DONE)
+**Arguments:** `<Driver ID> <Route Number> <Starting Frame> <Starting Station> <Ending Station>`<br>
+`Driver ID`: The ID of the assigned driver.<br>
+`Route Number`: The route number or the formatted route number (R0xx)<br>
+`Starting Frame`: The time the driver will spawn at a depot in Frames<br>
+`Starting Station`: The station the driver will start on.<br>
+`Ending Station`: The station the driver will end on.
+
+Creates a leg to that assigned driver and adds it to the list of legs of the active shift, then exports it.
+
+#### Examples
+
+`add leg 0 1 0 sc sac` will create a new leg on R001 under Driver ID 0, then will spawn on frame 0, which is 00:00:00. The driver will start the leg at Stepford Central, then ends at Stepford Airport Central.
+
+`add leg 1 24 4560 sc lbts` will create a new leg on R024 under Driver ID 1, then will spawn on frame 2560, which is 19:00:00. The driver will start the leg at Stepford Central, then ends at Llyn-by-the-Sea.
