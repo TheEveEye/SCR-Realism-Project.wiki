@@ -2,11 +2,11 @@ Commands can be executed in the Network Planner, without using any prefix. They 
 
 This page documents all commands that can be executed in the Network Planner, including examples and notes to what you can, and cannot do.
 ### Key:
-- `<argument>` - Requiered argument
+- `<argument>` - Required argument
 - `[argument]` - Optional argument
 
 # Static Commands
-Static commands are commands, that can be executed without needing information of a selected shift.
+Static commands are commands, that can be executed without needing information from a selected shift.
 
 
 ### helloworld
